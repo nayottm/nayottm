@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="4" viewBox="0 0 880 4" role="presentation">
+  <style>
+    .bar { fill: url(#grad-light); }
+    @media (prefers-color-scheme: dark) {
+      .bar { fill: url(#grad-dark); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="grad-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D7CBD9" stop-opacity="0" />
+      <stop offset="18%" stop-color="#917F92" stop-opacity="0.7" />
+      <stop offset="44%" stop-color="#C93E2B" stop-opacity="0.95" />
+      <stop offset="56%" stop-color="#B87514" stop-opacity="0.95" />
+      <stop offset="82%" stop-color="#917F92" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#D7CBD9" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#291D2C" stop-opacity="0" />
+      <stop offset="18%" stop-color="#675869" stop-opacity="0.85" />
+      <stop offset="44%" stop-color="#F25945" stop-opacity="0.95" />
+      <stop offset="56%" stop-color="#ECA333" stop-opacity="0.95" />
+      <stop offset="82%" stop-color="#917F92" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#291D2C" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect class="bar" x="0" y="0.5" width="880" height="3" rx="1.5" />
+</svg>
