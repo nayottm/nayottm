@@ -44,6 +44,13 @@ Open to student projects, hackathons and open source.
   <img width="720" alt="GitHub trophies for nayottm" src="https://github-trophies.vercel.app/?username=nayottm&theme=flat&no-frame=true&no-bg=true&row=1&column=6&margin-w=10&margin-h=8">
 </picture>
 
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nayottm/nayottm/output/github-contribution-grid-snake-dark.svg">
+  <img width="720" alt="Snake animation eating the GitHub contribution graph of nayottm" src="https://raw.githubusercontent.com/nayottm/nayottm/output/github-contribution-grid-snake.svg">
+</picture>
+
 <br><br>
 
 <a href="mailto:nayoahmad437@gmail.com"><img src="./assets/email.svg" height="42" alt="Email" /></a>
